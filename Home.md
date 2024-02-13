@@ -1,0 +1,3 @@
+# Welcome to the csv2html wiki!
+
+The project "csv2html" is part of a larger project called "Transformations." This project aims at bundling activities and insights related to the task of data transformation. The sibling projects of "csv2html" are "excel2csv," "csv2json," "xml2json" ...
